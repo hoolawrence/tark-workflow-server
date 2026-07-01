@@ -1,4 +1,7 @@
 .env
+.gocache/
+.gomodcache/
+/server
 bin/
 dist/
 coverage.out

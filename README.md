@@ -77,6 +77,7 @@ Phase 1:
 - Use managed PostgreSQL.
 - Keep `GITHUB_DRY_RUN=true` for demo environments.
 - Connect the Android client to `https://<api-host>/api/tasks/draft`.
+- Use GitHub Actions to run CI and publish a production Docker image to GHCR.
 
 Phase 2:
 
